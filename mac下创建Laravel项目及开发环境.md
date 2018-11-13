@@ -176,3 +176,5 @@ laravel new blog
 然后 sudo vim php-fpm.conf，修改php-fpm.conf文件，在文件中error_log  = /usr/local/var/log/php-fpm.log
 
 3）再次执行命令 `sudo php-fpm`
+
+3。浏览器访问 http://blog 就可以访问了。
