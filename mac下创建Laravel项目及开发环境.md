@@ -177,4 +177,6 @@ laravel new blog
 
 3）再次执行命令 `sudo php-fpm`
 
+https://blog.csdn.net/QFire/article/details/78680717?locationNum=1&fps=1
+
 3。浏览器访问 http://blog 就可以访问了。
