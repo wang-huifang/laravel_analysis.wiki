@@ -69,3 +69,44 @@
         `Schema::dropIfExists('jd_order_commission_shares');`
     `}`
 `}`
+
+
+要运行应用中所有未执行的迁移，可以使用 Artisan 命令提供的 migrate方法:
+
+`php artisan migrate`
+
+在生产环境中强制运行迁移 有些迁移操作是毁灭性的，这意味着它们可能造成数据的丢失，为了避免在生产环境数据库中运行这些命令，你将会在运行这些命令之前被提示并确 认。想要强制运行这些命令而不被提示，可以使用 --force  标记:
+
+`php artisan migrate --force`
+ 
+回滚迁移
+
+想要回滚最新的一次迁移”操作“，可以使用rollback   命令，注意这将会回滚最后一批运行的迁移，可能包含多个迁移文件:
+
+`php artisan migrate:rollback`
+
+你也可以通过rollback命令上提供的step选项来回滚指定数目的迁移，例如，下面的命令将会回滚最后五条迁移:
+
+`php artisan migrate:rollback --step=5`
+
+migrate:reset命令将会回滚所有的应用迁移:
+
+`php artisan migrate:reset`
+
+在单个命令中回滚 & 迁移
+
+migrate:refresh命令将会先回滚所有数据库迁移，然后运行 migrate  命令。这个命令可以有效的重建整个数据库:
+
+`php artisan migrate:refresh // 重建数据库并填充数据...`
+`php artisan migrate:refresh --seed`
+
+当然，你也可以回滚或重建指定数量的迁移 —— 通过refresh命令提供的step选项，例如，下面的命令将会回滚或重建最后五条迁移:
+
+`php artisan migrate:refresh --step=5`
+
+删除所有表 & 迁移
+
+migrate:fresh命令将会先从数据库中删除所有表然后执行  migrate 命令:
+
+`php artisan migrate:fresh`
+`php artisan migrate:fresh --seed`
