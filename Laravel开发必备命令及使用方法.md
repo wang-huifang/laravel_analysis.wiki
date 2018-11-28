@@ -1,3 +1,4 @@
+`php artisan list`
 
 ## 创建模型
 
@@ -110,3 +111,9 @@ migrate:fresh命令将会先从数据库中删除所有表然后执行  migrate 
 
 `php artisan migrate:fresh`
 `php artisan migrate:fresh --seed`
+
+## 单元测试
+
+测试用例： `php artisan make:test Feature\JdOrderBonusTest`
+
+测试命令 `phpunit `
