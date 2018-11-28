@@ -7,6 +7,8 @@
 
 接着：`source ~/.bashrc`
 
+## 问题2
+
 ➜  blog_test phpunit
 
 PHPUnit 6.5.13 by Sebastian Bergmann and contributors.
